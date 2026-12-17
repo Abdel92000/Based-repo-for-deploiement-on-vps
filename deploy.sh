@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-
+main() {
 cd ~/apps/Based-repo-for-deploiement-on-vps
 
 if [ ! -f .env ]; then
@@ -23,5 +23,8 @@ fi
 
 docker image prune -f
 echo "Déploiement terminé"
+}
+
+main
 
  
